@@ -1,6 +1,6 @@
 # CHIP-8 Emulator for Arduino Uno
 
-This is a bare-metal CHIP-8 emulator written in pure C for the Arduino Uno (ATmega328P). The Arduino runs classic CHIP-8 games and sends the 64x32 pixel display to your computer's terminal as ASCII art over USB serial, while keyboard input from your laptop controls the games. The emulator stores game ROMs in flash memory and uses optimized bit-packing to fit within the Arduino's 2KB RAM constraint, implementing all CHIP-8 opcodes including graphics, input handling, and timing systems. To use it, simply upload the firmware, open the serial monitor at 9600 baud, and watch the games render in real-time as you control them with your keyboard.
+This is a CHIP-8 emulator written in C for the Arduino Uno (ATmega328P). The Arduino runs classic CHIP-8 games and sends the 64x32 pixel display to your computer's terminal as ASCII art over USB serial, while keyboard input from your laptop controls the games. The emulator stores game ROMs in flash memory and uses optimized bit-packing to fit within the Arduino's 2KB RAM constraint, implementing all CHIP-8 opcodes including graphics, input handling, and timing systems. To use it, simply upload the firmware, open the serial monitor at 9600 baud, and watch the games render in real-time as you control them with your keyboard.
 
 ## How to Run
 
