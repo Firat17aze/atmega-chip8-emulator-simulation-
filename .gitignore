@@ -1,0 +1,9 @@
+.pio
+.vscode
+*.hex
+*.elf
+*.bin
+*.eep
+*.lss
+*.sym
+*.map
